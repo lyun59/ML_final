@@ -53,7 +53,8 @@ ML_final/
 ├── report/
 │   ├── report.md                              # full write-up
 │   └── report.pdf
-└── requirements.txt
+├── requirements.txt
+└── LICENSE
 ```
 
 ## Getting started
@@ -72,3 +73,7 @@ jupyter lab
 
 - **Apple-Silicon GPUs and Keras:** the credit-risk DNN is deliberately trained on the CPU. With the `tensorflow-metal` plugin (1.2.0, TensorFlow 2.16), its training loss *increased* over the epochs and the test ROC-AUC fell from about 0.92 to about 0.83.
 - **Revision (December 2026):** after the course submission, the credit-risk part was corrected and re-run. The classical baselines had been trained on the 7-feature subset, and the DNN on the faulty GPU plugin. See the [revision notes](report/report.md#revision-notes) in the report.
+
+## License
+
+This project is released under the [MIT License](LICENSE). The datasets are not covered by it and keep their own licenses (see [data/README.md](data/README.md)).
