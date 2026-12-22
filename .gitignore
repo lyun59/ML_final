@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Datasets that are not redistributed here (see data/README.md)
+data/fer2013/
+data/*.zip
+
+# Model weights and other generated files
+*.ckpt
+*.pt
+*.pth
+*.h5
+*.keras
